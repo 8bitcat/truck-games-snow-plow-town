@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "title": "",
-  "zip": "",
-  "sha256": ""
+  "version": "1.0.1",
+  "title": "The guide continues where you left off and the arrow follows the streets",
+  "zip": "app-paket/snowplow-1.0.1.zip",
+  "sha256": "d509442be2cecb643262f365d369daa51d9ce9890d328b3154b3412ac63664ca"
 }
