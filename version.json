@@ -1,6 +1,6 @@
 {
-  "version": "1.0.5",
-  "title": "Snow Watch, emergency runs, a monthly event and a street of your own",
-  "zip": "app-paket/snowplow-1.0.5.zip",
-  "sha256": "9e8c21052b92def6d68e5f195793acb10ae18c073f4d9542b607e71b1d92bd8e"
+  "version": "1.1.1",
+  "title": "A loading screen with the snowplow, and taps in the guide always count",
+  "zip": "app-paket/snowplow-1.1.1.zip",
+  "sha256": "09e92eab5a809c9b7d1067b200d77fe45943450e9582131d145a4fe6a684f5a5"
 }
