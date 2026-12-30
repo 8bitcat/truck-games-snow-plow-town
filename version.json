@@ -1,6 +1,6 @@
 {
-  "version": "1.1.1",
-  "title": "A loading screen with the snowplow, and taps in the guide always count",
-  "zip": "app-paket/snowplow-1.1.1.zip",
-  "sha256": "09e92eab5a809c9b7d1067b200d77fe45943450e9582131d145a4fe6a684f5a5"
+  "version": "1.2.0",
+  "title": "Plow Companies: a street contest, 24 contracts and four companies",
+  "zip": "app-paket/snowplow-1.2.0.zip",
+  "sha256": "335eb7612f28035b1bf741cc2cf1e5ba5a439ddcf6fdf953ca84753451772f28"
 }
